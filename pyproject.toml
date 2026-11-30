@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smile-pixhawk"
+version = "0.1.0"
+description = "Simple, safe PX4 drone flights for beginners (MAVSDK + motion capture)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "BSD-3-Clause"}
+maintainers = [
+    {name = "Eric Tantay", email = "ericjaytantay@gmail.com"},
+    {name = "Junfei Xie", email = "jxie4@sdsu.edu"},
+    {name = "Sakshi Bharambe", email = "sakshi558701@gmail.com"},
+]
+dependencies = ["mavsdk-grpc"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+test = ["pytest"]
+
+[project.scripts]
+smile-pixhawk-preflight = "smile_pixhawk.tools.preflight:main"
+smile-pixhawk-kill = "smile_pixhawk.tools.kill:main"
+
+[tool.setuptools]
+packages = ["smile_pixhawk", "smile_pixhawk.tools"]

@@ -1,0 +1,6 @@
+flight_logs/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+preview.png
+.venv/
